@@ -1,16 +1,34 @@
-## Hi there 👋
+# 🤖 IA WF Company
 
-<!--
-**IAWFCOMPANY/IAWFCOMPANY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Agência especializada em **automação, agentes de IA e integrações inteligentes**  
+para empresas que precisam escalar atendimento, vendas e operações.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧩 O que fazemos
+- 🤖 Agentes de IA para WhatsApp, Chatwoot e canais omnichannel
+- 🔄 Automações com n8n
+- 🧠 Integração com APIs, CRMs e bancos de dados
+- 📊 Fluxos inteligentes de atendimento, vendas e pós-venda
+
+---
+
+## 🛠️ Stack principal
+- **IA**: OpenAI / GPT
+- **Automação**: n8n
+- **Backend**: Supabase
+- **Atendimento**: Chatwoot
+- **Infra**: Docker / VPS
+- **Versionamento**: Git + GitHub
+
+---
+
+## 📂 Repositórios
+- **Velar-Imoveis** → agentes de IA para imobiliária
+- **MoneyMOB** → automações e fluxos financeiros
+- **Bases internas** → prompts, templates e documentação
+
+---
+
+## 🌐 Contato
+🔗 https://iawfcompany.com.br
